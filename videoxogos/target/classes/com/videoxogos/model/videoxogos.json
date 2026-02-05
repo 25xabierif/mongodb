@@ -1,0 +1,54 @@
+{
+    "puntuacions":
+    [
+        {
+            "xogador":"Mario",
+            "xogo":"Space Invaders",
+            "puntuacion":1200,
+            "duracion":15,
+            "nivel":3
+        },
+        {
+            "xogador":"Adam",
+            "xogo":"Space Invaders",
+            "puntuacion":1600,
+            "duracion":17,
+            "nivel":4
+        },
+        {
+            "xogador":"Xabier",
+            "xogo":"Tetris",
+            "puntuacion":999999,
+            "duracion":70,
+            "nivel":100
+        },
+        {
+            "xogador":"Álvaro",
+            "xogo":"Arkanoid",
+            "puntuacion":7300,
+            "duracion":36,
+            "nivel":7
+        },
+        {
+            "xogador":"Eloy",
+            "xogo":"Pang",
+            "puntuacion":4350,
+            "duracion":32,
+            "nivel":10
+        },
+        {
+            "xogador":"Rodrigo",
+            "xogo":"Super Mario Bros",
+            "puntuacion":35600,
+            "duracion":60,
+            "nivel":18
+        },
+        {
+            "xogador":"Pablo",
+            "xogo":"Super Mario Bros",
+            "puntuacion":43500,
+            "duracion":71,
+            "nivel":23
+        }
+    ]
+}

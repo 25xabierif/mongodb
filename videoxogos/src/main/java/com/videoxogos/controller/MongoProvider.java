@@ -34,7 +34,7 @@ public final class MongoProvider implements AutoCloseable {
                 "mongodb://admin:admin123@localhost:27017/?authSource=admin"
         );
         String dbName = envOrDefault("MONGO_DB", "videoxogos");
-        String colName = envOrDefault("MONGO_COLLECTION", "partidas");
+        String colName = envOrDefault("MONGO_COLLECTION", "puntuaciones");
 
         // 2) Crear settings a partir de la URI.
         //    Aqui podrias configurar timeouts, SSL, etc. Para aula lo dejamos simple.
@@ -60,7 +60,7 @@ public final class MongoProvider implements AutoCloseable {
      *
      * @return coleccion MongoDB que almacena documentos de empleados
      */
-    public MongoCollection<Document> empleados() {
+    public MongoCollection<Document> puntuaciones() {
         return collection;
     }
 
