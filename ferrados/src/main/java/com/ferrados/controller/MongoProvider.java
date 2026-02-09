@@ -19,7 +19,7 @@ public final class MongoProvider implements AutoCloseable {
     /** Coleccion de trabajo (Document representa BSON/JSON). */
     private final MongoCollection<Document> collection;
 
-    private static MongoProvider mongoProviderUtil;
+    private static MongoProvider instance;
 
     /**
      * Crea el proveedor y prepara el acceso a la coleccion.
@@ -49,10 +49,10 @@ public final class MongoProvider implements AutoCloseable {
     }
 
     public static synchronized MongoProvider getInstance(){
-        if(mongoProviderUtil == null){
-            mongoProviderUtil = new MongoProvider();
+        if(instance == null){
+            instance = new MongoProvider();
         }
-        return mongoProviderUtil;
+        return instance;
     }
 
     /**
@@ -66,6 +66,10 @@ public final class MongoProvider implements AutoCloseable {
 
     public MongoCollection<Document> getCollection(String collectionName){
         return database.getCollection(collectionName);
+    }
+
+    public MongoDatabase getDatabase(){
+        return database;
     }
 
     /**
